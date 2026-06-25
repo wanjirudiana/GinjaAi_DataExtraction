@@ -1,0 +1,28 @@
+cat > .gitignore << 'EOF'
+# Virtual Environment - DON'T ADD TO GIT!
+venv/
+.venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+temp_*.png
+temp_page_*.png
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# API Keys
+.env
+*.key
+EOFvenv/

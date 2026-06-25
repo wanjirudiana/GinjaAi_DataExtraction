@@ -1,0 +1,12 @@
+claim_id,filename,method,confidence,is_valid,flags,extracted_member_id,extracted_patient_name,extracted_provider_name,extracted_date_of_service,extracted_diagnosis_code,extracted_procedure_code,extracted_claimed_amount,extracted_currency,extracted_invoice_number
+CLM-20260626-001,Deepak Bodkhe Claim Form.pdf,ocr,0.7225,False,missing_date_of_service,1536400,Bodkhe,"Simon Roger
+Specialization Goh envealogat
+RMDC Reg No",,,,1536400.0,,oice
+CLM-20260626-002,Nairobi_Lifecare_Hospital_Invoice_Deepak_Bodkhe.pdf,pdf_text,0.7,True,,1536400,Deepak Bodkhe,NAIROBI,2026-02-12,,,9548.97,KES,NLH-INV-2026-002
+CLM-20260626-003,Nairobi_Lifecare_Hospital_Invoice_Sharma_Siddharth.pdf,pdf_text,0.7,True,,1536500,Sharma Siddharth,NAIROBI,2026-02-12,,,17000,KES,NLH-INV-2026-003
+CLM-20260626-004,Nairobi_Lifecare_Hospital_Invoice_Wanjiku_Kamau.pdf,pdf_text,0.7,True,,1538500,Wanjiku Kamau,LIFECARE,2026-02-12,,,4300,KES,oice
+CLM-20260626-005,Sharma Siddharth Claim Form.pdf,ocr,0.7893604651162791,False,missing_date_of_service,1536500,Sharma,"Wanjiku Mwangi
+Specialization Yee Sade
+RMDC Reg No",,,,1536500.0,,oice
+CLM-20260626-006,claim form Wanjiku Kamua.pdf,ocr,0.7308411214953271,True,,1538500,,"ERIC ABAYO
+Specialization O",2026-02-12,,,1538500.0,,oice

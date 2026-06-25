@@ -1,0 +1,156 @@
+[
+  {
+    "claim_id": "CLM-20260626-001",
+    "filename": "Deepak Bodkhe Claim Form.pdf",
+    "extraction_method": "ocr",
+    "format_detected": "scanned",
+    "confidence_score": 0.7225,
+    "fields_extracted": {
+      "member_id": "1536400",
+      "patient_name": "Bodkhe",
+      "provider_name": "Simon Roger\nSpecialization Goh envealogat\nRMDC Reg No",
+      "invoice_number": "oice",
+      "claimed_amount": "1536400.0"
+    },
+    "fields_missing": [
+      "provider_id",
+      "date_of_service",
+      "diagnosis_code",
+      "procedure_code",
+      "currency"
+    ],
+    "is_valid": false,
+    "validation_flags": [
+      "missing_date_of_service"
+    ],
+    "raw_text_snippet": "Eden Care Medical Health Insurance Claims Form\n\n\u00a9) EDEN CARE\n\nVisit ID; 20011941\n\n1. Patient Details\nMembership number. 1536400\n\nSurname Bodkhe\n\nFirstname(s)(asperidentitydocument) | Deepak\n\nDate of b",
+    "processed_at": "2026-06-26T01:47:25.268598"
+  },
+  {
+    "claim_id": "CLM-20260626-002",
+    "filename": "Nairobi_Lifecare_Hospital_Invoice_Deepak_Bodkhe.pdf",
+    "extraction_method": "pdf_text",
+    "format_detected": "text",
+    "confidence_score": 0.7,
+    "fields_extracted": {
+      "member_id": "1536400",
+      "patient_name": "Deepak Bodkhe",
+      "provider_name": "NAIROBI",
+      "date_of_service": "2026-02-12",
+      "claimed_amount": "9548.97",
+      "currency": "KES",
+      "invoice_number": "NLH-INV-2026-002"
+    },
+    "fields_missing": [
+      "provider_id",
+      "diagnosis_code",
+      "procedure_code"
+    ],
+    "is_valid": true,
+    "validation_flags": [],
+    "raw_text_snippet": "Nairobi Lifecare Hospital\nNAIROBI\nLIFECARE\nOutpatient Invoice\nInvoice No: NLH-INV-2026-002\nFull Name: Deepak Bodkhe\nInsurance Member No: 1536400\nHospital No: 800120\nVisit Type: Outpatient\nPhone: -\nDat",
+    "processed_at": "2026-06-26T01:47:25.336275"
+  },
+  {
+    "claim_id": "CLM-20260626-003",
+    "filename": "Nairobi_Lifecare_Hospital_Invoice_Sharma_Siddharth.pdf",
+    "extraction_method": "pdf_text",
+    "format_detected": "text",
+    "confidence_score": 0.7,
+    "fields_extracted": {
+      "member_id": "1536500",
+      "patient_name": "Sharma Siddharth",
+      "provider_name": "NAIROBI",
+      "date_of_service": "2026-02-12",
+      "claimed_amount": "17000",
+      "currency": "KES",
+      "invoice_number": "NLH-INV-2026-003"
+    },
+    "fields_missing": [
+      "provider_id",
+      "diagnosis_code",
+      "procedure_code"
+    ],
+    "is_valid": true,
+    "validation_flags": [],
+    "raw_text_snippet": "Nairobi Lifecare Hospital\nNAIROBI\nLIFECARE\nOutpatient Invoice\nInvoice No: NLH-INV-2026-003\nFull Name: Sharma Siddharth\nInsurance Member No: 1536500\nHospital No: 100120\nVisit Type: Dental\nPhone: -\nDate",
+    "processed_at": "2026-06-26T01:47:25.387055"
+  },
+  {
+    "claim_id": "CLM-20260626-004",
+    "filename": "Nairobi_Lifecare_Hospital_Invoice_Wanjiku_Kamau.pdf",
+    "extraction_method": "pdf_text",
+    "format_detected": "text",
+    "confidence_score": 0.7,
+    "fields_extracted": {
+      "member_id": "1538500",
+      "patient_name": "Wanjiku Kamau",
+      "provider_name": "LIFECARE",
+      "date_of_service": "2026-02-12",
+      "claimed_amount": "4300",
+      "currency": "KES",
+      "invoice_number": "oice"
+    },
+    "fields_missing": [
+      "provider_id",
+      "diagnosis_code",
+      "procedure_code"
+    ],
+    "is_valid": true,
+    "validation_flags": [],
+    "raw_text_snippet": "NAIROBI Nairobi Lifecare Hospital\nLIFECARE\nOutpatient Invoice\nFull Name: Wanjiku Kamau\nInsurance Member No: 1538500\nHospital No: 400120\nVisit Type: Outpatient\nPhone: 250781261474\nDate: 12 Feb 2026\nSer",
+    "processed_at": "2026-06-26T01:47:25.435046"
+  },
+  {
+    "claim_id": "CLM-20260626-005",
+    "filename": "Sharma Siddharth Claim Form.pdf",
+    "extraction_method": "ocr",
+    "format_detected": "scanned",
+    "confidence_score": 0.7893604651162791,
+    "fields_extracted": {
+      "member_id": "1536500",
+      "patient_name": "Sharma",
+      "provider_name": "Wanjiku Mwangi\nSpecialization Yee Sade\nRMDC Reg No",
+      "invoice_number": "oice",
+      "claimed_amount": "1536500.0"
+    },
+    "fields_missing": [
+      "provider_id",
+      "date_of_service",
+      "diagnosis_code",
+      "procedure_code",
+      "currency"
+    ],
+    "is_valid": false,
+    "validation_flags": [
+      "missing_date_of_service"
+    ],
+    "raw_text_snippet": "\u00a9) EDEN CARE\n\nEden Care Medical Health Insurance Claims Form\nVisit ID: 20011942\n1. Patient Details\n\nMembership number: 1536500\n\nSurname Sharma\n\nFirstname(s)(as peridentitydocument) Siddharth\n\nDate of ",
+    "processed_at": "2026-06-26T01:47:29.489383"
+  },
+  {
+    "claim_id": "CLM-20260626-006",
+    "filename": "claim form Wanjiku Kamua.pdf",
+    "extraction_method": "ocr",
+    "format_detected": "scanned",
+    "confidence_score": 0.7308411214953271,
+    "fields_extracted": {
+      "member_id": "1538500",
+      "provider_name": "ERIC ABAYO\nSpecialization O",
+      "date_of_service": "2026-02-12",
+      "invoice_number": "oice",
+      "claimed_amount": "1538500.0"
+    },
+    "fields_missing": [
+      "patient_name",
+      "provider_id",
+      "diagnosis_code",
+      "procedure_code",
+      "currency"
+    ],
+    "is_valid": true,
+    "validation_flags": [],
+    "raw_text_snippet": "\u00a9) EDEN CARE\n\nEden Care Medical Health Insurance Claims Form\n\nVisit ID: 20011943\n1. Pationt Detaites\nMembership number 1538500\n\nSumame . Kamau\n\nFirstname(s)(as peridentitydocument) Wanjiku\n\nDate of bi",
+    "processed_at": "2026-06-26T01:47:50.005916"
+  }
+]
